@@ -1,0 +1,27 @@
+{
+  "title": "Deploy complete",
+  "description": "Version 1.2.0 is now live for everyone.",
+  "color": 5793266,
+  "url": "https://example.com/releases/1.2.0",
+  "thumbnail": {
+    "url": "https://example.com/assets/thumb.png"
+  },
+  "image": {
+    "url": "https://example.com/assets/screenshot.png"
+  },
+  "fields": [
+    {
+      "name": "Environment",
+      "value": "production",
+      "inline": true
+    },
+    {
+      "name": "Region",
+      "value": "eu-west-1",
+      "inline": true
+    }
+  ],
+  "footer": {
+    "text": "dc2kit example embed"
+  }
+}

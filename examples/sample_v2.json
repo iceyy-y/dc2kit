@@ -1,0 +1,79 @@
+[
+  {
+    "type": 17,
+    "accent_color": 5793266,
+    "spoiler": false,
+    "components": [
+      {
+        "type": 9,
+        "components": [
+          {
+            "type": 10,
+            "content": "### Deploy complete"
+          },
+          {
+            "type": 10,
+            "content": "Version 1.2.0 is now live for everyone."
+          }
+        ],
+        "accessory": {
+          "type": 11,
+          "media": {
+            "url": "https://example.com/assets/thumb.png"
+          }
+        }
+      },
+      {
+        "type": 14,
+        "divider": true,
+        "spacing": 1
+      },
+      {
+        "type": 10,
+        "content": "**Environment**\nproduction"
+      },
+      {
+        "type": 10,
+        "content": "**Region**\neu-west-1"
+      },
+      {
+        "type": 12,
+        "items": [
+          {
+            "media": {
+              "url": "https://example.com/assets/screenshot.png"
+            }
+          }
+        ]
+      },
+      {
+        "type": 13,
+        "file": {
+          "url": "https://example.com/assets/release-notes.txt",
+          "filename": "release-notes.txt"
+        }
+      },
+      {
+        "type": 10,
+        "content": "-# dc2kit example embed"
+      },
+      {
+        "type": 1,
+        "components": [
+          {
+            "type": 2,
+            "style": 5,
+            "label": "Release notes",
+            "url": "https://example.com/releases/1.2.0"
+          },
+          {
+            "type": 2,
+            "style": 2,
+            "label": "Dismiss",
+            "custom_id": "dismiss"
+          }
+        ]
+      }
+    ]
+  }
+]

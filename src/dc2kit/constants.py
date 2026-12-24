@@ -1,0 +1,87 @@
+"""Discord Components V2 constants.
+
+Component type IDs and documented limits used by the validator. These mirror
+Discord's Components V2 limits; they are intentionally plain module-level
+constants so callers can import and compare against them.
+"""
+
+# Component type IDs
+ACTION_ROW = 1
+BUTTON = 2
+STRING_SELECT = 3
+TEXT_INPUT = 4
+USER_SELECT = 5
+ROLE_SELECT = 6
+MENTIONABLE_SELECT = 7
+CHANNEL_SELECT = 8
+SECTION = 9
+TEXT_DISPLAY = 10
+THUMBNAIL = 11
+MEDIA_GALLERY = 12
+FILE = 13
+SEPARATOR = 14
+CONTAINER = 17
+
+COMPONENT_TYPES = frozenset(
+    {
+        ACTION_ROW,
+        BUTTON,
+        STRING_SELECT,
+        TEXT_INPUT,
+        USER_SELECT,
+        ROLE_SELECT,
+        MENTIONABLE_SELECT,
+        CHANNEL_SELECT,
+        SECTION,
+        TEXT_DISPLAY,
+        THUMBNAIL,
+        MEDIA_GALLERY,
+        FILE,
+        SEPARATOR,
+        CONTAINER,
+    }
+)
+
+SELECT_TYPES = frozenset(
+    {STRING_SELECT, USER_SELECT, ROLE_SELECT, MENTIONABLE_SELECT, CHANNEL_SELECT}
+)
+
+# Documented limits
+MAX_TOTAL_COMPONENTS = 40
+MAX_TOTAL_TEXT_CHARS = 4000
+MAX_ACTION_ROW_ITEMS = 5
+MAX_SELECT_OPTIONS = 25
+MAX_MEDIA_GALLERY_ITEMS = 10
+MAX_SECTION_COMPONENTS = 3
+MAX_BUTTON_LABEL_LEN = 80
+MAX_CUSTOM_ID_LEN = 100
+MAX_TEXT_DISPLAY_LEN = 4000
+
+__all__ = [
+    "ACTION_ROW",
+    "BUTTON",
+    "STRING_SELECT",
+    "TEXT_INPUT",
+    "USER_SELECT",
+    "ROLE_SELECT",
+    "MENTIONABLE_SELECT",
+    "CHANNEL_SELECT",
+    "SECTION",
+    "TEXT_DISPLAY",
+    "THUMBNAIL",
+    "MEDIA_GALLERY",
+    "FILE",
+    "SEPARATOR",
+    "CONTAINER",
+    "COMPONENT_TYPES",
+    "SELECT_TYPES",
+    "MAX_TOTAL_COMPONENTS",
+    "MAX_TOTAL_TEXT_CHARS",
+    "MAX_ACTION_ROW_ITEMS",
+    "MAX_SELECT_OPTIONS",
+    "MAX_MEDIA_GALLERY_ITEMS",
+    "MAX_SECTION_COMPONENTS",
+    "MAX_BUTTON_LABEL_LEN",
+    "MAX_CUSTOM_ID_LEN",
+    "MAX_TEXT_DISPLAY_LEN",
+]
